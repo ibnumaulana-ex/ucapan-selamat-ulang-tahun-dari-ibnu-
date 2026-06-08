@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ka Ika</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#ff6ec7,#7873f5,#4facfe,#43e97b);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:90%;
+    max-width:800px;
+    padding:40px;
+    text-align:center;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+    color:white;
+    animation:fade 2s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+    text-shadow:0 0 15px rgba(255,255,255,.8);
+}
+
+.subtitle{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.message{
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.note{
+    margin-top:30px;
+    padding:20px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.15);
+}
+
+.from{
+    margin-top:20px;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+.star{
+    position:absolute;
+    color:white;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100vh);
+    }
+    to{
+        transform:translateY(100vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎂 Happy Birthday Ka Ika 🎉</h1>
+
+    <div class="subtitle">
+        Semoga hari ini menjadi awal dari banyak kebahagiaan baru ✨
+    </div>
+
+    <div class="message">
+        Selamat ulang tahun, Ka Ika.<br><br>
+
+        Semoga di usia yang baru ini Ka Ika selalu diberikan
+        kesehatan, kebahagiaan, umur yang panjang, rezeki yang
+        melimpah, serta kemudahan dalam setiap langkah yang dijalani.
+
+        <br><br>
+
+        Semoga semua harapan, cita-cita, dan impian yang sedang
+        diperjuangkan dapat tercapai. Tetap menjadi pribadi yang baik,
+        kuat, dan selalu dikelilingi oleh orang-orang yang sayang
+        kepada Ka Ika.
+
+        <br><br>
+
+        Semoga Allah SWT selalu memberikan perlindungan,
+        keberkahan, dan kebahagiaan dalam setiap perjalanan hidup
+        Ka Ika.
+
+        <br><br>
+
+        Aamiin Ya Rabbal Alamin 🤲✨
+    </div>
+
+    <div class="note">
+        💌 <b>Catatan Kecil</b><br><br>
+
+        Terima kasih sudah menjadi orang yang baik dan selalu
+        menyebarkan energi positif. Semoga semua yang diinginkan
+        segera terwujud dan hari-hari Ka Ika selalu dipenuhi
+        kebahagiaan.
+
+        <br><br>
+
+        Dan tentunya...
+        <br><br>
+
+        🌶️🍜 <b>Ditunggu traktiran seblaknya ya, Ka Ika! 😆</b>
+    </div>
+
+    <div class="from">
+        Dengan doa terbaik,<br>
+        ❤️ Ibnu Maulana
+    </div>
+</div>
+
+<script>
+for(let i=0;i<40;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.innerHTML="✨";
+    star.style.left=Math.random()*100+"%";
+    star.style.fontSize=(Math.random()*20+10)+"px";
+    star.style.animationDuration=(Math.random()*8+5)+"s";
+    document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
